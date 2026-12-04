@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "publisher": "RemakeList",
-  "source": "https://remakelist.com",
+  "source": "https://remakelist.com/",
   "languages": [
     "en",
     "zh-CN",
@@ -8654,7 +8654,7 @@
         }
       },
       "start": "download_with_original_assets",
-      "start_url": "https://github.com/sonofskywalker3/khdays-358-android/releases/tag/android-0.1.4-beta8",
+      "start_url": "https://github.com/sonofskywalker3/khdays-358-android/releases",
       "code_license": "Project code uses MIT with upstream and third-party notices retained. This does not grant rights to Square Enix/Disney game files or optional HD collection assets.",
       "code_license_url": "https://github.com/sonofskywalker3/khdays-358-android/blob/master/LICENSE",
       "code_license_sources": [
@@ -9183,5 +9183,5 @@
       "author_url": "https://github.com/i2kiselev"
     }
   ],
-  "content_sha256": "cfe607c827cf25201f02c68e639bdfe312e1919f7550457a844144baca15e6bc"
+  "content_sha256": "56447c2111bec6e70303688fd28d362812d0d742fb8c1910bfbf280c9bc513a6"
 }

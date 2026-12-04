@@ -3320,7 +3320,7 @@ Wii U《旷野之息》的早期 Windows 移植，在本机转换游戏代码并
 Yokimitsuro 原生《王国之心 358/2 天》移植的 Android 分支，在 AYN Thor 上提供双屏布局，手机上则共享单屏。
 
 原作或参考对象: **王国之心 358/2 天** · 基于反编译的项目  
-[下载程序并自备游戏文件](https://github.com/sonofskywalker3/khdays-358-android/releases/tag/android-0.1.4-beta8) · [浏览 RemakeList](https://remakelist.com/zh/remakes/khdays-358-android/?utm_source=github&utm_medium=repository&utm_campaign=awesome-remakelist&utm_content=khdays-358-android-zh-CN)
+[下载程序并自备游戏文件](https://github.com/sonofskywalker3/khdays-358-android/releases) · [浏览 RemakeList](https://remakelist.com/zh/remakes/khdays-358-android/?utm_source=github&utm_medium=repository&utm_campaign=awesome-remakelist&utm_content=khdays-358-android-zh-CN)
 
 <details>
 <summary>要求与截图</summary>

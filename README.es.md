@@ -3320,7 +3320,7 @@ Original o referencia: **The Legend of Zelda: Breath of the Wild (Wii U)** · Re
 Fork Android del port nativo Kingdom Hearts 358/2 Days de Yokimitsuro, con dos pantallas en AYN Thor y pantalla compartida en teléfonos.
 
 Original o referencia: **Kingdom Hearts 358/2 Days** · Proyecto basado en descompilación  
-[Descargar y aportar tus archivos del juego](https://github.com/sonofskywalker3/khdays-358-android/releases/tag/android-0.1.4-beta8) · [Explorar RemakeList](https://remakelist.com/es/remakes/khdays-358-android/?utm_source=github&utm_medium=repository&utm_campaign=awesome-remakelist&utm_content=khdays-358-android-es)
+[Descargar y aportar tus archivos del juego](https://github.com/sonofskywalker3/khdays-358-android/releases) · [Explorar RemakeList](https://remakelist.com/es/remakes/khdays-358-android/?utm_source=github&utm_medium=repository&utm_campaign=awesome-remakelist&utm_content=khdays-358-android-es)
 
 <details>
 <summary>Requisitos y capturas</summary>
