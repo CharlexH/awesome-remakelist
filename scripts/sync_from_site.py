@@ -20,7 +20,7 @@ def digest(payload):
 
 
 def validate_feed(data):
-    if data.get('schema_version') != 2 or data.get('publisher') != 'RemakeList' or data.get('source') != 'https://remakelist.com':
+    if data.get('schema_version') != 2 or data.get('publisher') != 'RemakeList' or (data.get('source') or '').rstrip('/') != 'https://remakelist.com':
         raise ValueError('Unexpected catalog schema or publisher')
     if set(data) != {'schema_version', 'publisher', 'source', 'featured_ids', 'languages', 'projects', 'content_sha256'}:
         raise ValueError('Unexpected catalog fields')
